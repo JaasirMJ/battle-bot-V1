@@ -1,0 +1,383 @@
+{
+  "version": "v1",
+  "updated": "2026-12-04",
+  "notes": "Versioned game data table. Costs, upgrade times and troop stats come from here, never from the model. Every block lists its source. Values marked verified=false were taken from a web source and should be checked in game before the live evaluation. Missing values are left out on purpose: the bot will say it cannot confirm them and ask you.",
+  "troops": {
+    "source": "https://bloxodes.com/wiki/clash-of-clans/troops (updated 2026-11-30)",
+    "verified": false,
+    "items": {
+      "Barbarian": {
+        "category": "elixir",
+        "housing": 1,
+        "barracks_level": 1,
+        "unlock_th": 1
+      },
+      "Archer": {
+        "category": "elixir",
+        "housing": 1,
+        "barracks_level": 2,
+        "unlock_th": 1
+      },
+      "Giant": {
+        "category": "elixir",
+        "housing": 5,
+        "barracks_level": 3,
+        "unlock_th": 2
+      },
+      "Goblin": {
+        "category": "elixir",
+        "housing": 1,
+        "barracks_level": 4,
+        "unlock_th": 2
+      },
+      "Wall Breaker": {
+        "category": "elixir",
+        "housing": 2,
+        "barracks_level": 5,
+        "unlock_th": 3
+      },
+      "Balloon": {
+        "category": "elixir",
+        "housing": 5,
+        "barracks_level": 6,
+        "unlock_th": 4
+      },
+      "Wizard": {
+        "category": "elixir",
+        "housing": 4,
+        "barracks_level": 7,
+        "unlock_th": 5
+      },
+      "Healer": {
+        "category": "elixir",
+        "housing": 14,
+        "barracks_level": 8,
+        "unlock_th": 6
+      },
+      "Dragon": {
+        "category": "elixir",
+        "housing": 20,
+        "barracks_level": 9,
+        "unlock_th": 7
+      },
+      "P.E.K.K.A": {
+        "category": "elixir",
+        "housing": 25,
+        "barracks_level": 10,
+        "unlock_th": 8
+      },
+      "Baby Dragon": {
+        "category": "elixir",
+        "housing": 10,
+        "barracks_level": 11,
+        "unlock_th": 9
+      },
+      "Miner": {
+        "category": "elixir",
+        "housing": 6,
+        "barracks_level": 12,
+        "unlock_th": 10
+      },
+      "Electro Dragon": {
+        "category": "elixir",
+        "housing": 30,
+        "barracks_level": 13,
+        "unlock_th": 11
+      },
+      "Yeti": {
+        "category": "elixir",
+        "housing": 18,
+        "barracks_level": 14,
+        "unlock_th": 12
+      },
+      "Dragon Rider": {
+        "category": "elixir",
+        "housing": 25,
+        "barracks_level": 15,
+        "unlock_th": 13
+      },
+      "Electro Titan": {
+        "category": "elixir",
+        "housing": 32,
+        "barracks_level": 16,
+        "unlock_th": 14
+      },
+      "Root Rider": {
+        "category": "elixir",
+        "housing": 20,
+        "barracks_level": 17,
+        "unlock_th": 15
+      },
+      "Thrower": {
+        "category": "elixir",
+        "housing": 16,
+        "barracks_level": 18,
+        "unlock_th": 16
+      },
+      "Meteor Golem": {
+        "category": "elixir",
+        "housing": 40,
+        "barracks_level": 19,
+        "unlock_th": 17
+      },
+      "Minion": {
+        "category": "dark",
+        "housing": 2,
+        "barracks_level": 1,
+        "unlock_th": 7
+      },
+      "Hog Rider": {
+        "category": "dark",
+        "housing": 5,
+        "barracks_level": 2,
+        "unlock_th": 7
+      },
+      "Valkyrie": {
+        "category": "dark",
+        "housing": 8,
+        "barracks_level": 3,
+        "unlock_th": 8
+      },
+      "Golem": {
+        "category": "dark",
+        "housing": 30,
+        "barracks_level": 4,
+        "unlock_th": 8
+      },
+      "Witch": {
+        "category": "dark",
+        "housing": 12,
+        "barracks_level": 5,
+        "unlock_th": 9
+      },
+      "Lava Hound": {
+        "category": "dark",
+        "housing": 30,
+        "barracks_level": 6,
+        "unlock_th": 9
+      },
+      "Bowler": {
+        "category": "dark",
+        "housing": 6,
+        "barracks_level": 7,
+        "unlock_th": 10
+      },
+      "Ice Golem": {
+        "category": "dark",
+        "housing": 15,
+        "barracks_level": 8,
+        "unlock_th": 11
+      },
+      "Headhunter": {
+        "category": "dark",
+        "housing": 6,
+        "barracks_level": 9,
+        "unlock_th": 12
+      },
+      "Apprentice Warden": {
+        "category": "dark",
+        "housing": 20,
+        "barracks_level": 10,
+        "unlock_th": 13
+      },
+      "Druid": {
+        "category": "dark",
+        "housing": 16,
+        "barracks_level": 11,
+        "unlock_th": 14
+      },
+      "Furnace": {
+        "category": "dark",
+        "housing": 18,
+        "barracks_level": 12,
+        "unlock_th": 15
+      },
+      "Ruin Witch": {
+        "category": "dark",
+        "housing": 26,
+        "barracks_level": 13,
+        "unlock_th": 16
+      }
+    }
+  },
+  "spells": {
+    "source": "https://bloxodes.com/wiki/clash-of-clans/spells; TH5-TH11 rows cross-checked with https://clashofclans.fandom.com/wiki/Spell_Factory",
+    "verified": false,
+    "items": {
+      "Lightning": {
+        "category": "elixir",
+        "housing": 1,
+        "unlock_th": 5
+      },
+      "Healing": {
+        "category": "elixir",
+        "housing": 2,
+        "unlock_th": 6
+      },
+      "Rage": {
+        "category": "elixir",
+        "housing": 2,
+        "unlock_th": 7
+      },
+      "Jump": {
+        "category": "elixir",
+        "housing": 2,
+        "unlock_th": 9
+      },
+      "Freeze": {
+        "category": "elixir",
+        "housing": 1,
+        "unlock_th": 9
+      },
+      "Clone": {
+        "category": "elixir",
+        "housing": 3,
+        "unlock_th": 10
+      },
+      "Invisibility": {
+        "category": "elixir",
+        "housing": 1,
+        "unlock_th": 11
+      },
+      "Recall": {
+        "category": "elixir",
+        "housing": 2,
+        "unlock_th": 13
+      },
+      "Revive": {
+        "category": "elixir",
+        "housing": 2,
+        "unlock_th": 15
+      },
+      "Totem": {
+        "category": "elixir",
+        "housing": 1,
+        "unlock_th": 16
+      },
+      "Heroic": {
+        "category": "elixir",
+        "housing": 2,
+        "unlock_th": 17
+      },
+      "Poison": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 8
+      },
+      "Earthquake": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 8
+      },
+      "Haste": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 9
+      },
+      "Skeleton": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 9
+      },
+      "Bat": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 10
+      },
+      "Overgrowth": {
+        "category": "dark",
+        "housing": 2,
+        "unlock_th": 12
+      },
+      "Ice Block": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 14
+      },
+      "Angry": {
+        "category": "dark",
+        "housing": 1,
+        "unlock_th": 15
+      }
+    }
+  },
+  "army_capacity_by_th": {
+    "source": "https://clashofclans.fandom.com/wiki/Army_Camp - number of camps x per-camp capacity at the highest camp level the TH allows (TH17: 4 x 85 = 340 stated on page). Assumes every camp is maxed for that TH.",
+    "verified": false,
+    "assumes_max_camps": true,
+    "items": {
+      "1": 20,
+      "2": 30,
+      "3": 70,
+      "4": 80,
+      "5": 135,
+      "6": 150,
+      "7": 200,
+      "8": 200,
+      "9": 220,
+      "10": 240,
+      "11": 260,
+      "12": 280,
+      "13": 300,
+      "14": 300,
+      "15": 320,
+      "16": 320,
+      "17": 340,
+      "18": 340
+    }
+  },
+  "spell_capacity_by_th": {
+    "source": "https://clashofclans.fandom.com/wiki/Spell_Factory - Spell Factory + Dark Spell Factory (+1). Page has no rows past TH16, so TH17+ is intentionally missing: enter your capacity in your profile.",
+    "verified": false,
+    "assumes_max_factories": true,
+    "items": {
+      "5": 3,
+      "6": 5,
+      "7": 7,
+      "8": 7,
+      "9": 9,
+      "10": 11,
+      "11": 11,
+      "12": 11,
+      "13": 11,
+      "14": 11,
+      "15": 11,
+      "16": 11
+    }
+  },
+  "attack_limits": {
+    "source": "plan example army ('4 heroes'); verify in game",
+    "verified": false,
+    "max_heroes_per_attack": 4
+  },
+  "upgrades": {
+    "source": "EMPTY ON PURPOSE - fill with costs and times you copy from the game (format below). The scheduler refuses to quote a cost or time that is not in this table.",
+    "verified": false,
+    "format_example": {
+      "Archer Queen": {
+        "20": {
+          "cost": 0,
+          "resource": "dark_elixir",
+          "time_hours": 0
+        }
+      }
+    },
+    "items": {}
+  },
+  "priorities": {
+    "source": "your own priority order for the builder/lab scheduler; edit freely",
+    "builders": [
+      "hero",
+      "defense",
+      "army_building",
+      "resource",
+      "wall"
+    ],
+    "lab": [
+      "main_attack_troops",
+      "spells",
+      "other_troops",
+      "siege"
+    ]
+  }
+}

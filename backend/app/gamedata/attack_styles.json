@@ -1,0 +1,19 @@
+{
+  "notes": "Short list of attack styles per Town Hall level (plan: Before the live evaluation). Left empty on purpose so the bot never invents a meta. Add the styles you actually use, then the Tactician will pick from them.",
+  "format_example": {
+    "13": [
+      {
+        "name": "your style name",
+        "core_troops": [
+          "Troop"
+        ],
+        "core_spells": [
+          "Spell"
+        ],
+        "entry_rule": "where it starts",
+        "notes": "when it works"
+      }
+    ]
+  },
+  "by_th": {}
+}
